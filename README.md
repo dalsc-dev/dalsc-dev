@@ -2,15 +2,16 @@
 
 # Danish K (dALSC)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=2F81F7&center=true&vCenter=true&width=820&lines=B.Tech+Computer+Science+Student+(3rd+Year);Aspiring+Software+Engineer;Founder+of+evidebus.com+and+toolkitgen.com;Google+Student+Ambassador;MuLearn+Cybersecurity+Lead)](https://github.com/dalsc-dev)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1500&color=2F81F7&center=true&vCenter=true&width=820&lines=B.Tech+Computer+Science+Student+(3rd+Year);Aspiring+Software+Engineer;Founder+of+evidebus.com;Google+Student+Ambassador;MuLearn+Cybersecurity+Lead)](https://github.com/dalsc-dev)
 
-**B.Tech Computer Science and Engineering, Third Year | College of Engineering Pathanapuram, Kerala, India**
+**B.Tech Computer Science and Engineering (3rd Year) | College of Engineering Pathanapuram, Kerala, India**
 
-[Portfolio](https://danishk.web.app) | [LinkedIn](https://linkedin.com/in/dalsc) | [Google Developer Profile](https://developers.google.com/profile/u/dalsc) | [HackerRank](https://www.hackerrank.com/profile/dalsc2) | [evidebus.com](https://evidebus.com) | [toolkitgen.com](https://toolkitgen.com)
+[Portfolio](https://danishk.web.app) · [LinkedIn](https://linkedin.com/in/dalsc) · [Google Developer Profile](https://developers.google.com/profile/u/dalsc) · [HackerRank](https://www.hackerrank.com/profile/dalsc2) · [evidebus.com](https://evidebus.com)
 
-<img src="https://raw.githubusercontent.com/dalsc-dev/dalsc-dev/main/metrics.base.svg" alt="GitHub profile overview" />
+<br />
 
-<img src="https://raw.githubusercontent.com/dalsc-dev/dalsc-dev/main/metrics.isocalendar.svg" alt="Isometric contribution calendar" />
+<img src="https://raw.githubusercontent.com/dalsc-dev/dalsc-dev/main/metrics.base.svg" alt="GitHub profile overview" width="48%" />
+<img src="https://raw.githubusercontent.com/dalsc-dev/dalsc-dev/main/metrics.isocalendar.svg" alt="Isometric contribution calendar" width="48%" />
 
 </div>
 
@@ -18,28 +19,27 @@
 
 ## About
 
-Third-year Computer Science and Engineering student from Kerala, India, aspiring to build a career in software engineering. I learn by building real products: full-stack web platforms, privacy-first browser tools, developer utilities, mobile apps, and security tools.
+Third-year Computer Science and Engineering student from Kerala, India, focused on building production software, developer tooling, mobile applications, and security utilities.
 
-I am the founder and lead developer of [evidebus.com](https://evidebus.com), a community-driven Kerala public transit platform with 168K+ users, and of [toolkitgen.com](https://toolkitgen.com), a free platform of 190+ browser-based utilities that run entirely on the user's device. I am also the MuLearn Cybersecurity Lead at my college, an official Google Student Ambassador, and a Google Developer Program member.
+I am the founder and lead developer of [evidebus.com](https://evidebus.com), a community-driven Kerala public transit platform serving 168K+ users. I also serve as the MuLearn Cybersecurity Lead at my college, an official Google Student Ambassador, and a member of the Google Developer Program.
 
 **Open to:** Software engineering internships, entry-level developer roles, cybersecurity collaborations, and open-source contributions.
 
 ---
 
-## Featured Platforms
+## Featured Platform
 
 | Platform | Role | Description |
 | :--- | :--- | :--- |
-| [evidebus.com](https://evidebus.com) | Founder and Lead Developer | Crowdsourced public transit platform for Kerala with bus schedules, routes, live crowd levels, and digital departure boards. Built as a React single-page app with Firestore real-time data and Tailwind CSS. 168K+ users. |
-| [toolkitgen.com](https://toolkitgen.com) | Founder and Lead Developer | Free, privacy-first platform with 190+ browser-based utilities, calculators, and benchmarks. All processing runs locally with no sign-ups, no server-side data handling, and offline Progressive Web App support. Includes developer utilities, hardware benchmarks (WebGPU, SSD speed, input devices), startup and freelance calculators, and a customizable "My Hub" dashboard. |
+| [evidebus.com](https://evidebus.com) | Founder & Lead Developer | Crowdsourced public transit platform for Kerala featuring bus schedules, routes, live crowd levels, and digital departure boards. Built as a React single-page application with Firestore real-time data and Tailwind CSS. 168K+ users. |
 
 ---
 
-## Leadership and Community
+## Leadership & Community
 
-- **Google Student Ambassador**, College of Engineering Pathanapuram: organizing workshops on Google Cloud, AI, and modern web technologies.
-- **MuLearn Cybersecurity Lead**, College of Engineering Pathanapuram: leading campus security initiatives and mentoring peers in ethical hacking, systems security, and network defense.
-- **GDG on Campus member:** active in the Google Developer Groups community.
+- **Google Student Ambassador**, College of Engineering Pathanapuram — organizing workshops on Google Cloud, AI, and modern web technologies.
+- **MuLearn Cybersecurity Lead**, College of Engineering Pathanapuram — leading campus security initiatives and mentoring peers in ethical hacking, systems security, and network defense.
+- **GDG on Campus Member** — active participant in the Google Developer Groups community.
 
 ---
 
@@ -49,17 +49,17 @@ Member of the Google Developer Program. Public profile: [Danish K on Google Deve
 
 | Recognition | Type | Earned |
 | :--- | :--- | :--- |
-| Google Maps Platform Innovators | Program badge | Apr 2025 |
-| Firebase Studio Developer Community | Program badge | Apr 2025 |
-| Serverless ecommerce web app with Python, Cloud Run, Cloud SQL, and Firebase | Skill badge | Jan 2024 |
-| Google Skills | Learning badge | Dec 2023 |
 | 5-Day AI Agents Intensive: Vibe Coding Course with Google | Course | Jun 2026 |
+| Google Maps Platform Innovators | Program Badge | Apr 2025 |
+| Firebase Studio Developer Community | Program Badge | Apr 2025 |
+| Serverless Ecommerce Web App with Python, Cloud Run, Cloud SQL, and Firebase | Skill Badge | Jan 2024 |
+| Google Skills | Learning Badge | Dec 2023 |
 
 ---
 
 ## Open-Source Projects
 
-### Security and Secrets Protection
+### Security & Secrets Protection
 
 | Project | Description |
 | :--- | :--- |
@@ -69,11 +69,11 @@ Member of the Google Developer Program. Public profile: [Danish K on Google Deve
 | [env-sentinel](https://github.com/dalsc-dev/env-sentinel) | Environment variable and schema drift auditor for JS, TS, Python, and Go codebases. |
 | [port-scanner](https://github.com/dalsc-dev/port-scanner) | Lightweight Bash port scanning tool for network fundamentals. |
 
-### DevOps and Code Quality
+### DevOps & Code Quality
 
 | Project | Description |
 | :--- | :--- |
-| [docker-diet](https://github.com/dalsc-dev/docker-diet) | Docker image layer bloat and cache invalidation inspector that works without running Docker. |
+| [docker-diet](https://github.com/dalsc-dev/docker-diet) | Docker image layer bloat and cache invalidation inspector that runs without a Docker daemon. |
 | [ghost-dep-hunter](https://github.com/dalsc-dev/ghost-dep-hunter) | Detects unused dependencies and undeclared phantom imports in JS/TS projects. |
 | [api-spec-diff](https://github.com/dalsc-dev/api-spec-diff) | OpenAPI and Swagger breaking-change detector and backward compatibility auditor. |
 | [sql-schema-drift](https://github.com/dalsc-dev/sql-schema-drift) | Database schema drift detector that generates forward and rollback migration SQL. |
@@ -81,26 +81,26 @@ Member of the Google Developer Program. Public profile: [Danish K on Google Deve
 | [asset-crunch](https://github.com/dalsc-dev/asset-crunch) | SVG optimizer and media size budget guard for CI and Core Web Vitals. |
 | [doc-anchor-guard](https://github.com/dalsc-dev/doc-anchor-guard) | Markdown anchor, relative link, and asset integrity validator. |
 
-### Git, Runtime, and Debugging Utilities
+### Git, Runtime & Debugging Utilities
 
 | Project | Description |
 | :--- | :--- |
-| [merge-lens](https://github.com/dalsc-dev/merge-lens) | Three-way git conflict visualizer and syntax-aware auto-resolution helper. |
+| [merge-lens](https://github.com/dalsc-dev/merge-lens) | Three-way Git conflict visualizer and syntax-aware auto-resolution helper. |
 | [git-scrub-branch](https://github.com/dalsc-dev/git-scrub-branch) | Detects and purges squash-merged branches using patch-id matching. |
-| [port-sentinel](https://github.com/dalsc-dev/port-sentinel) | Cross-platform port and zombie process warden that resolves EADDRINUSE errors. |
+| [port-sentinel](https://github.com/dalsc-dev/port-sentinel) | Cross-platform port and zombie process warden that resolves `EADDRINUSE` errors. |
 | [ndjson-lens](https://github.com/dalsc-dev/ndjson-lens) | Streaming log beautifier and latency profiler for Pino, Winston, Zap, and Docker. |
 | [cron-lens](https://github.com/dalsc-dev/cron-lens) | Cron expression explainer and multi-timezone schedule simulator. |
 | [uuid-toolkit](https://github.com/dalsc-dev/uuid-toolkit) | UUIDv7, ULID, NanoID, and UUIDv4 generator and decoder. |
 | [hyper-mock](https://github.com/dalsc-dev/hyper-mock) | Zero-config mock API, SSE streaming, and chaos testing server. |
 
-### AI and LLM Tooling
+### AI & LLM Tooling
 
 | Project | Description |
 | :--- | :--- |
 | [repocontext](https://github.com/dalsc-dev/repocontext) | Token-budget aware repository context packer for LLMs (Claude, GPT-4, Gemini). |
 | [prompt-eval-harness](https://github.com/dalsc-dev/prompt-eval-harness) | Deterministic LLM prompt regression and guardrails test runner. |
 
-### Mobile and Web Applications
+### Mobile & Web Applications
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
@@ -124,29 +124,28 @@ Member of the Google Developer Program. Public profile: [Danish K on Google Deve
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | JavaScript, TypeScript, C, C++, Dart, Kotlin, Bash, SQL, HTML5, CSS3 |
+| **Languages** | JavaScript, TypeScript, Python, C, C++, Dart, Kotlin, Bash, SQL, HTML5, CSS3 |
 | **Frontend** | React, Tailwind CSS, Progressive Web Apps (PWA), Responsive Design, Technical SEO |
-| **Backend and Data** | Node.js, Express, Firebase, Firestore, REST APIs, Microservices, SQL, DBMS |
+| **Backend & Data** | Node.js, Express, Firebase, Firestore, REST APIs, Microservices, SQL, DBMS |
 | **Mobile** | Flutter, Android (Kotlin) |
 | **Cybersecurity** | Network Defense, Ethical Hacking, ReDoS Analysis, Secrets Detection, TLS Inspection |
-| **Cloud and AI** | Google Cloud, Cloud Run, Cloud SQL, Firebase, LLM Tooling, FastAI |
-| **DevOps and Tooling** | Git, GitHub, GitHub Actions, Docker, CI Pipelines, Linux, Command Line |
-| **Systems and Hardware** | Operating Systems, Computer Architecture, Embedded Systems, Low-Latency Input Mapping |
+| **Cloud & AI** | Google Cloud, Cloud Run, Cloud SQL, Firebase, LLM Tooling, FastAI |
+| **DevOps & Tooling** | Git, GitHub, GitHub Actions, Docker, CI Pipelines, Linux, Command Line |
+| **Systems & Hardware** | Operating Systems, Computer Architecture, Embedded Systems, Low-Latency Input Mapping |
 
 ---
 
 ## Education
 
-**Bachelor of Technology, Computer Science and Engineering** (2024 - 2028)
+**Bachelor of Technology, Computer Science and Engineering** (2024 – 2028)  
 College of Engineering Pathanapuram, Kerala, India
-Currently in third year.
 
 ---
 
 ## Connect
 
 - **Portfolio:** [danishk.web.app](https://danishk.web.app)
-- **Platforms:** [evidebus.com](https://evidebus.com) | [toolkitgen.com](https://toolkitgen.com)
+- **Platform:** [evidebus.com](https://evidebus.com)
 - **LinkedIn:** [linkedin.com/in/dalsc](https://linkedin.com/in/dalsc)
 - **Google Developer Profile:** [developers.google.com/profile/u/dalsc](https://developers.google.com/profile/u/dalsc)
 - **HackerRank:** [hackerrank.com/profile/dalsc2](https://www.hackerrank.com/profile/dalsc2)
